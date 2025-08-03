@@ -1,0 +1,14 @@
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/bin/Debug/net9.0/ASSIGNMENT1
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/bin/Debug/net9.0/ASSIGNMENT1.deps.json
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/bin/Debug/net9.0/ASSIGNMENT1.runtimeconfig.json
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/bin/Debug/net9.0/ASSIGNMENT1.dll
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/bin/Debug/net9.0/ASSIGNMENT1.pdb
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.AssemblyInfoInputs.cache
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.AssemblyInfo.cs
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.dll
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/refint/ASSIGNMENT1.dll
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.pdb
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ASSIGNMENT1.genruntimeconfig.cache
+/Users/user/Desktop/academics/DCIT318/ASSIGNMENT1/ASSIGNMENT1/obj/Debug/net9.0/ref/ASSIGNMENT1.dll
